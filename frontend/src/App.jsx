@@ -2,7 +2,7 @@ import axios from "axios";
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8001/books/";
+const API = "https://library-management-1-ehim.onrender.com/books/";
 
 function App() {
   const [books, setBooks] = useState([]);
